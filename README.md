@@ -4,7 +4,7 @@
 
 [Visit Geo Enrichment](https://geo-enrich.1step.ai/) · [English website](https://geo-enrich.1step.ai/en/) · [Explore solutions](https://geo-enrich.1step.ai/en/solutions/) · [Create an account](https://geo-enrich.1step.ai/register)
 
-Geo Enrichment is a geospatial data enrichment and location intelligence platform developed by [1step.ai](https://1step.ai). It adds area-level demographic, household, housing and other available geographic statistics to customer, order and store addresses. Businesses can use this enriched address data in CRM analytics, market opportunity analysis, targeted marketing, retail site selection and service network planning.
+Geo Enrichment is a geospatial data enrichment and location intelligence platform developed by [1step.ai](https://www.1step.ai). It adds area-level demographic, household, housing and other available geographic statistics to customer, order and store addresses. Businesses can use this enriched address data in CRM analytics, market opportunity analysis, targeted marketing, retail site selection and service network planning.
 
 **The entire address enrichment process can run inside your enterprise network.** For supported markets, original customer addresses can be redacted, matched to locally authorized geographic data and enriched with statistical area profiles using the Python SDK or a private self-hosted service. This enables businesses with strict data-residency requirements to use location intelligence without sending their customer addresses to an external service.
 
