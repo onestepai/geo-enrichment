@@ -53,7 +53,7 @@ This deployment model gives enterprises control over where the original addresse
 
 These capabilities support retail and automotive networks, e-commerce, logistics, insurance operations, service providers and organizations managing customers or physical locations across multiple markets.
 
-The public market directory currently lists 42 markets. Coverage, match precision, available statistics and analysis features vary by market, data version and account permissions. Explore the latest [global coverage](https://geo-enrich.1step.ai/en/markets/).
+The public market directory currently lists 42 markets. The local SDK uses address reference indexes in 22 markets and coordinate-based statistical grids in 20 markets. Existing coordinates or an enterprise geocoder can supply the location for coordinate grids while area enrichment stays in the customer's own environment. Coverage, match precision, available statistics and analysis features vary by market, data version and account permissions. Explore the latest [global coverage](https://geo-enrich.1step.ai/en/markets/).
 
 ## Three ways to use Geo Enrichment
 
@@ -93,7 +93,7 @@ Yes. The platform adds local statistical context to customer, order and business
 
 ## Python SDK included in this project
 
-The [`sdk/`](sdk/) directory contains the complete open-source Geo Enrichment Python SDK, version **0.1.2**, along with its English developer guide and tests.
+The [`sdk/`](sdk/) directory contains the complete open-source Geo Enrichment Python SDK, version **0.1.3**, along with its English developer guide and tests.
 
 ### Install from source
 
@@ -105,7 +105,7 @@ cd geo-enrichment
 python -m pip install ./sdk
 ```
 
-You can also download the prebuilt SDK wheel from the [v0.1.2 release](https://github.com/onestepai/geo-enrichment/releases/tag/v0.1.2).
+You can also download the prebuilt SDK wheel from the [v0.1.3 release](https://github.com/onestepai/geo-enrichment/releases/tag/v0.1.3).
 
 ### Redact and enrich an address entirely inside your network
 
@@ -149,7 +149,7 @@ with Client(
 
 The SDK keeps its existing distribution name `geo-kyc-sdk`, Python import path `geo_kyc_sdk`, CLI and signing format for compatibility with previously integrated applications.
 
-The [standalone SDK repository](https://github.com/onestepai/geo-enrichment-sdk) remains the upstream source and release history. This project includes its publicly released v0.1.2 source under `sdk/`.
+The [standalone SDK repository](https://github.com/onestepai/geo-enrichment-sdk) remains the upstream source and release history. This project includes its publicly released v0.1.3 source under `sdk/`.
 
 ## Contact and license
 
