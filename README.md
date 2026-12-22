@@ -1,10 +1,10 @@
 # Geo Enrichment
 
-**Privacy-preserving location intelligence for customer growth, marketing, site selection and service coverage.**
+**Privacy-preserving address data enrichment and location intelligence for customer growth, marketing, site selection and service coverage.**
 
 [Visit Geo Enrichment](https://geo-enrich.1step.ai/) · [English website](https://geo-enrich.1step.ai/en/) · [Explore solutions](https://geo-enrich.1step.ai/en/solutions/) · [Create an account](https://geo-enrich.1step.ai/register)
 
-Geo Enrichment by [1step.ai](https://1step.ai) helps businesses understand the places associated with their customers, orders and physical locations. It connects addresses with available area-level population, household, housing and other statistical indicators, giving teams a common geographic foundation for commercial decisions.
+Geo Enrichment is a geospatial data enrichment and location intelligence platform developed by [1step.ai](https://1step.ai). It adds area-level demographic, household, housing and other available geographic statistics to customer, order and store addresses. Businesses can use this enriched address data in CRM analytics, market opportunity analysis, targeted marketing, retail site selection and service network planning.
 
 **The entire address enrichment process can run inside your enterprise network.** For supported markets, original customer addresses can be redacted, matched to locally authorized geographic data and enriched with statistical area profiles using the Python SDK or a private self-hosted service. This enables businesses with strict data-residency requirements to use location intelligence without sending their customer addresses to an external service.
 
@@ -76,6 +76,20 @@ Geo Enrichment returns area-level statistical context. Use profiles for aggregat
 - [Privacy and address data flows](https://geo-enrich.1step.ai/en/legal/privacy/) — review the handling of address fields, query records and local processing.
 
 Create an account to evaluate the hosted service using the available free online area-profile allowance.
+
+## Frequently asked questions about address enrichment
+
+### What is geo enrichment, and how does it differ from geocoding?
+
+Geocoding resolves an address to a geographic location. Geo enrichment adds the population, household, housing and other available statistical characteristics of the matched area to a business record. The result includes match precision and candidate areas, so teams can assess how accurately the address relates to the geographic data. See [address matching precision](https://geo-enrich.1step.ai/en/precision/).
+
+### Can I enrich customer addresses with demographic data entirely offline?
+
+Yes, for supported offline markets. Install the compatible runtime and authorized address package in the enterprise environment. The Python SDK or self-hosted service can then redact original addresses, match them to a local geographic index, and retrieve area-level demographic profiles without public network access.
+
+### Is Geo Enrichment suitable for CRM data, location analytics and site selection?
+
+Yes. The platform adds local statistical context to customer, order and business location records. Teams can combine that context with their own approved business data to compare customer penetration, campaign areas, store coverage and service territories. The [global coverage directory](https://geo-enrich.1step.ai/en/markets/) and [business solutions](https://geo-enrich.1step.ai/en/solutions/) describe the currently available capabilities.
 
 ## Python SDK included in this project
 
