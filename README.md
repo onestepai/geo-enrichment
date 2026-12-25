@@ -93,7 +93,7 @@ Yes. The platform adds local statistical context to customer, order and business
 
 ## Python SDK included in this project
 
-The [`sdk/`](sdk/) directory contains the complete open-source Geo Enrichment Python SDK, version **0.1.4**, along with its English developer guide and tests.
+The [`sdk/`](sdk/) directory contains the open-source Geo Enrichment Python SDK, its English developer guide and tests. The latest tagged release is **0.1.4**.
 
 ### Install from source
 
@@ -149,7 +149,7 @@ with Client(
 
 The SDK keeps its existing distribution name `geo-kyc-sdk`, Python import path `geo_kyc_sdk`, CLI and signing format for compatibility with previously integrated applications.
 
-The [standalone SDK repository](https://github.com/onestepai/geo-enrichment-sdk) remains the upstream source and release history. This project includes its publicly released v0.1.4 source under `sdk/`.
+The [standalone SDK repository](https://github.com/onestepai/geo-enrichment-sdk) hosts the upstream source and release history. The source included here also supports [signed offline grid analysis](sdk/README.md#signed-offline-grid-analysis) for population, commercial and building statistics where approved packages are available.
 
 ## Contact and license
 
