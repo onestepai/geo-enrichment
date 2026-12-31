@@ -1,20 +1,20 @@
-# Geo Enrichment
+# GeoTraits by 1step.ai
 
-**Privacy-preserving address data enrichment and location intelligence for customer growth, marketing, site selection and service coverage.**
+**Privacy-preserving address enrichment and location intelligence for CRM, retail site selection, area marketing and service coverage.**
 
-[Visit Geo Enrichment](https://geo-enrich.1step.ai/) · [English website](https://geo-enrich.1step.ai/en/) · [Explore solutions](https://geo-enrich.1step.ai/en/solutions/) · [Create an account](https://geo-enrich.1step.ai/register)
+[Visit GeoTraits](https://geo-enrich.1step.ai/en.html) · [Explore solutions](https://geo-enrich.1step.ai/en-solutions.html) · [Create an account](https://geo-enrich.1step.ai/register)
 
-Geo Enrichment is a geospatial data enrichment and location intelligence platform developed by [1step.ai](https://www.1step.ai). It adds area-level demographic, household, housing and other available geographic statistics to customer, order and store addresses. Businesses can use this enriched address data in CRM analytics, market opportunity analysis, targeted marketing, retail site selection and service network planning.
+GeoTraits is a location intelligence platform from [1step.ai](https://www.1step.ai). It links customer, order and store addresses to statistical areas and adds available population, household and housing data. Businesses can use these area profiles to compare store locations, plan local campaigns and enrich CRM records.
 
-**The entire address enrichment process can run inside your enterprise network.** For supported markets, original customer addresses can be redacted, matched to locally authorized geographic data and enriched with statistical area profiles using the Python SDK or a private self-hosted service. This enables businesses with strict data-residency requirements to use location intelligence without sending their customer addresses to an external service.
+**GeoTraits serves 51 markets through its hosted API. The Python SDK v0.1.5 supports offline address enrichment in 47 of those markets.** With a compatible runtime and an authorized market package installed and activated, enterprises can redact addresses, match them and generate area profiles entirely inside their own network.
 
-![Geo Enrichment product preview with an interactive local campaign area comparison](docs/images/product-preview.png)
+![GeoTraits product preview showing an interactive local campaign area comparison](docs/images/product-preview.png)
 
 *Product preview — compare local household counts and explore the context within an area.*
 
 ## Complete address enrichment inside your network
 
-Many enterprises have valuable address information in their CRM, order, insurance or service systems, but their security and privacy policies restrict external processing of customer records. Geo Enrichment supports a fully local query workflow for those environments.
+Many enterprises have valuable address information in their CRM, order, insurance or service systems, but their security and privacy policies restrict external processing of customer records. GeoTraits supports a fully local query workflow for those environments.
 
 ```mermaid
 flowchart LR
@@ -39,23 +39,23 @@ This deployment model gives enterprises control over where the original addresse
 
 [Explore the private SDK](https://geo-enrich.1step.ai/en/docs/sdk/) · [Explore the self-hosted service](https://geo-enrich.1step.ai/en/docs/self-hosted/) · [Review address data flows](https://geo-enrich.1step.ai/en/legal/privacy/)
 
-## How Geo Enrichment creates business value
+## Business use cases for GeoTraits
 
 | Business question | What you can do |
 | --- | --- |
 | Where are our customers concentrated? | Map customer and order distribution against local population and household characteristics. |
 | Which markets have room to grow? | Identify areas with relatively low customer penetration and prioritize commercial pilots. |
-| Where should the next branch or store open? | Compare candidate sites by incremental coverage, overlap with existing locations and business constraints. |
+| Where should the next branch or store open? | Compare A/B candidates by drive-time catchments and additional reach beyond existing locations. [Retail site selection](https://geo-enrich.1step.ai/en-solutions-site-selection.html) |
 | How can we improve our network? | Evaluate openings, relocations and closures against lost and gained service coverage. |
-| Where should we spend marketing budget? | Plan campaigns across geographic areas and compare results using your actual order and campaign data. |
+| Where should we spend marketing budget? | Compare orders per 1,000 households and review campaign performance against a control area. [Area marketing](https://geo-enrich.1step.ai/en-solutions-area-marketing.html) |
 | How should territories and service resources be allocated? | Identify gaps, overlaps and workload differences across operational areas. |
-| How reliable is our address data? | Enrich CRM records, identify coarse or unmatched addresses and improve the quality of business analysis. |
+| How reliable is our address data? | Add neighborhood statistics in batches and review coarse or unmatched records inside your network. [CRM address enrichment](https://geo-enrich.1step.ai/en-solutions-crm-address-enrichment.html) |
 
 These capabilities support retail and automotive networks, e-commerce, logistics, insurance operations, service providers and organizations managing customers or physical locations across multiple markets.
 
 The local SDK defines address-index lookup strategies for 24 markets and coordinate-grid lookup strategies for 23 markets. Existing coordinates or an enterprise geocoder can supply the location for coordinate grids while area enrichment stays in the customer's own environment. Local lookup requires a compatible runtime and an authorized package. Coverage, match precision, available statistics and analysis features vary by market, data version and account permissions. Explore the latest [global coverage](https://geo-enrich.1step.ai/en/markets/).
 
-## Three ways to use Geo Enrichment
+## Three ways to use GeoTraits
 
 | Integration | How it works | Use it when |
 | --- | --- | --- |
@@ -65,7 +65,7 @@ The local SDK defines address-index lookup strategies for 24 markets and coordin
 
 The SDK uses an embedded local reference index. No separate Knowledge Space service, Azure Search, Azure Maps or Google Maps API key is required for a supported offline SDK lookup. The self-hosted HTTP service uses its own deployed runtime and local supporting services, including Knowledge Space and PostgreSQL.
 
-Geo Enrichment returns area-level statistical context. Use profiles for aggregate analysis and business planning while respecting match precision and data limitations. Area statistics do not identify personal characteristics of an individual.
+GeoTraits returns area-level statistical context for aggregate analysis and business planning. Interpret results using the reported match precision and available data.
 
 ## Explore the platform
 
@@ -87,13 +87,13 @@ Geocoding resolves an address to a geographic location. Geo enrichment adds the 
 
 Yes, for supported offline markets. Install the compatible runtime and authorized address package in the enterprise environment. The Python SDK or self-hosted service can then redact original addresses, match them to a local geographic index, and retrieve area-level demographic profiles without public network access.
 
-### Is Geo Enrichment suitable for CRM data, location analytics and site selection?
+### Is GeoTraits suitable for CRM data, location analytics and site selection?
 
 Yes. The platform adds local statistical context to customer, order and business location records. Teams can combine that context with their own approved business data to compare customer penetration, campaign areas, store coverage and service territories. The [global coverage directory](https://geo-enrich.1step.ai/en/markets/) and [business solutions](https://geo-enrich.1step.ai/en/solutions/) describe the currently available capabilities.
 
 ## Python SDK included in this project
 
-The [`sdk/`](sdk/) directory contains the open-source Geo Enrichment Python SDK, its English developer guide and tests. The latest tagged release is **0.1.5**.
+The [`sdk/`](sdk/) directory contains the open-source GeoTraits Python SDK, its English developer guide and tests. The latest tagged release is **0.1.5**.
 
 ### Install from source
 
@@ -129,7 +129,7 @@ For multiple internal systems, use the [self-hosted service](https://geo-enrich.
 
 ### Try a hosted address query
 
-Obtain your access credentials from the [Geo Enrichment console](https://geo-enrich.1step.ai/console) and authorize the UK market. Store the AK/SK securely in the `GEO_KYC_ACCESS_KEY_ID` and `GEO_KYC_SECRET_ACCESS_KEY` environment variables or your application's secret manager.
+Obtain your access credentials from the [GeoTraits console](https://geo-enrich.1step.ai/console) and authorize the UK market. Store the AK/SK securely in the `GEO_KYC_ACCESS_KEY_ID` and `GEO_KYC_SECRET_ACCESS_KEY` environment variables or your application's secret manager.
 
 ```python
 from geo_kyc_sdk import Client, Credentials
